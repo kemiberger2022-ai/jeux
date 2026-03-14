@@ -1,0 +1,12 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: linear-gradient(skyblue, white);
+}
+
+canvas {
+  display: block;
+  margin: auto;
+  background: #cceeff;
+  border: 2px solid #333;
+}
